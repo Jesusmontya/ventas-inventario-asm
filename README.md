@@ -10,7 +10,9 @@ Proyecto de la Unidad 2 para gestionar un catálogo de productos, sus existencia
 
 ## Contenido
 
-- `AddTwo.asm`: código fuente MASM x86.
+- `VentasInventario.slnx`: solución de Visual Studio.
+- `VentasInventario/VentasInventario.vcxproj`: proyecto de Visual Studio (MASM + Irvine32).
+- `VentasInventario/VentasInventario.asm`: código fuente MASM x86.
 - `inventario-inicial.txt`: catálogo y existencias de referencia.
 - `INFORME.md`: informe breve de diseño y funcionamiento.
 - `PRUEBAS.md`: tabla de entradas, resultados esperados y resultados obtenidos.
@@ -23,11 +25,11 @@ Proyecto de la Unidad 2 para gestionar un catálogo de productos, sus existencia
 
 ## Compilación y ejecución en Visual Studio
 
-1. Cree un proyecto vacío de C++ para Windows de 32 bits (`x86`).
-2. Agregue `AddTwo.asm` al proyecto y marque el archivo como elemento de compilación MASM.
-3. Configure las rutas de inclusión y bibliotecas de Irvine32, incluyendo `Irvine32.inc` y `Irvine32.lib`.
-4. Compile en configuración `Debug` o `Release`, plataforma `x86`.
-5. Ejecute el programa desde Visual Studio o el archivo `.exe` generado.
+1. Instale la biblioteca Irvine32 en `C:\Irvine` (el proyecto ya apunta a esa ruta para `Irvine32.inc` y `Irvine32.lib`). Si está en otra carpeta, ajuste *Propiedades del proyecto → Microsoft Macro Assembler → Include Paths* y *Vinculador → Directorios de bibliotecas adicionales*.
+2. Abra `VentasInventario.slnx` (si su versión de Visual Studio no admite ese formato, abra `VentasInventario/VentasInventario.vcxproj`).
+3. El proyecto usa el conjunto de herramientas v145; si Visual Studio lo solicita, acepte reasignarlo al que tenga instalado.
+4. Seleccione **Debug | x86 (Win32)**.
+5. Compile con **Ctrl + Shift + B** y ejecute con **Ctrl + F5**.
 
 El programa crea o actualiza `inventario.bin` al usar la opción 6. Ese archivo guarda los stocks como datos binarios y se vuelve a cargar al iniciar la aplicación.
 

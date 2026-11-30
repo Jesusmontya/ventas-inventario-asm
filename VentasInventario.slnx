@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="VentasInventario/VentasInventario.vcxproj" Id="2cb870f8-4500-4a5e-bda7-e3b62b65b4f0" />
+</Solution>
